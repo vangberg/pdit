@@ -97,4 +97,4 @@ are supported, e.g. images.
 
 from IPython.display import Image
 
-Image('https://pdit.dev/pea.png')
+Image('https://raw.githubusercontent.com/vangberg/pdit/main/pea.png')

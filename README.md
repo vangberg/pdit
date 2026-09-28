@@ -20,7 +20,7 @@ uvx --with "pdit[demo]" pdit --demo
 
 ## Manual
 
-See the [website](https://pdit.dev/manual/).
+See the [manual](https://github.com/vangberg/pdit/blob/main/MANUAL.md).
 
 ## Development
 

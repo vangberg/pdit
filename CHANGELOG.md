@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Fixed
+- The demo loads its example image from GitHub instead of pdit.dev, which is being retired.
+
 ## 0.8.0a2 - 2026-02-13
 
 ### Fixed
